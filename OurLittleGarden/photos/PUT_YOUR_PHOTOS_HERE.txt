@@ -1,0 +1,1 @@
+Place your personal photos in this folder. Then update the image paths in assets/js/script.js under the PHOTOS object. Example: photos/our-favorite.jpg
