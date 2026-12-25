@@ -7,8 +7,24 @@
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
 /* Our Story: responsive video and Little Moments audio cards */
-.story-video{width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:16px;margin:14px 0 10px;background:linear-gradient(135deg,#dff3ff,#d9c8f2);border:5px solid #fff;box-shadow:0 8px 22px #72549c22}
-.story-video video{display:block;width:100%;height:100%;object-fit:cover}
+.story-video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 16px;
+    margin: 14px 0 10px;
+    background: linear-gradient(135deg,#dff3ff,#d9c8f2);
+    border: 5px solid #fff;
+    box-shadow: 0 8px 22px #72549c22;
+}
+
+.story-video iframe {
+    display: block;
+    width: 100%;
+    height: 120%;
+    margin-top: -9%;
+    border: none;
+}
 .video-caption{text-align:center!important;color:#72549c!important;font:600 1.25rem Caveat!important;margin:0 0 12px!important}
 .moments-intro{margin-bottom:14px!important}
 .audio-moments{display:grid;grid-template-columns:1fr;gap:12px;margin-top:14px}
