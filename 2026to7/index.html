@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#000000">
+  <title>Canvas Fireworks — A Message for You</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="canvas">Canvas is not supported by your browser.</canvas>
+
+  <!-- Envelope in the upper-left corner -->
+  <button id="messageButton" class="message-button" type="button" aria-label="Open your message">
+    💌
+    <span class="click-tooltip">Click me!</span>
+  </button>
+
+  <!-- Personal message modal -->
+  <div id="messageModal" class="modal-overlay" role="dialog"
+       aria-modal="true" aria-labelledby="messageTitle">
+    <div class="message-modal">
+      <button id="closeModal" class="close-modal" type="button" aria-label="Close message">&times;</button>
+      <div class="letter-icon">💌</div>
+      <h1 id="messageTitle">2027 Wish</h1>
+      <div class="letter-divider"></div>
+
+      <p>
+        My last gift for you this year alii is a wish.<br><br>
+
+        May we always be the partners we always wanted. May we always improve and have peace with one another. May we laugh more, have more fun together and create more memories with each other, consistently loving one another. May we grow individually without growing apart. May we achieve our dreams the life that we want to achieve from ourselves. May we always create a love we dont just keep choosing, but genuinely love being in. I will never get tired creating these type of gifts as this is one of the ways of showing you how much I remember and appreciate you.
+        <br><br>
+        Happy New Year Alii. 
+      </p>
+
+      <p>
+        Whenever you feel like it, click anywhere on the screen and
+        make a little magic of your own. ✨
+      </p>
+
+      <div class="letter-footer">May someday we celebrate a new year with you beside me.❤️</div>
+    </div>
+  </div>
+
+  <!-- Guidance message -->
+  <div class="firework-guide">
+    ✨ Try mo mag tap kahit saan dyan alii! ✨
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
